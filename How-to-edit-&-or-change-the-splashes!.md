@@ -2,8 +2,8 @@
 
 To start, make sure you have:
 <ol>
- <li> <a href="#down">Downloaded</a> the resource pack </li>
- <li> <a href="">Opened</a> the resource pack </li>
+ <li><a href="#down">Downloaded</a> the resource pack</li>
+  <img id="down" src="" alt="How to download the resource pack">
+ <li><a href="#open">Opened</a> the resource pack</li>
+  <img id="open" src="" alt="Opening the resource pack">
 </ol>
-
-<img id="down" src="">
